@@ -107,7 +107,7 @@ const deleteHabit = (id: number) => {
                 class="w-full py-16 text-center bg-zinc-50 dark:bg-zinc-950/30 border border-zinc-150 dark:border-zinc-900 rounded-lg"
             >
                 <span class="text-2xl mb-2 block">✨</span>
-                <p class="text-xs text-zinc-400 dark:text-zinc-550">
+                <p class="text-xs text-zinc-400 dark:text-zinc-500">
                     No habits created yet. Click "New Habit" to start your tracking journey!
                 </p>
             </div>

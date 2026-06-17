@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import ThemeToggle from '@/components/ThemeToggle.vue';
 import { ref } from 'vue';
 
 defineProps<{
@@ -17,7 +16,7 @@ const handleMouseMove = (e: MouseEvent) => {
     
     const xc = rect.width / 2;
     const yc = rect.height / 2;
-    const rotateX = -(y - yc) / 30; // Sangat tipis dan smooth
+    const rotateX = -(y - yc) / 30; // Subtle tilt effect
     const rotateY = (x - xc) / 30;
     
     card.value.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.005, 1.005, 1.005)`;
@@ -30,12 +29,7 @@ const handleMouseLeave = () => {
 </script>
 
 <template>
-    <div class="min-h-screen flex flex-col justify-center items-center bg-white dark:bg-black text-black dark:text-white p-6 relative transition-colors duration-300 font-sans">
-        <!-- Theme Toggle -->
-        <div class="absolute top-6 right-6">
-            <ThemeToggle />
-        </div>
-
+    <div class="flex-1 flex flex-col justify-center items-center py-12 px-6 font-sans">
         <!-- 3D Card container -->
         <div 
             ref="card"
