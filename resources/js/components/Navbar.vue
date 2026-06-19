@@ -28,7 +28,7 @@ const user = computed(() => (page.props as any).auth?.user);
                 </button>
                 <Link href="/" class="text-sm font-black uppercase tracking-widest hover:opacity-80 transition-opacity flex items-center gap-2">
                     <span class="w-5.5 h-5.5 bg-black dark:bg-white rounded-full flex items-center justify-center text-white dark:text-black font-serif text-xs">I</span>
-                    <span>InertiaApp</span>
+                    <span>Habbit</span>
                 </Link>
             </div>
             
